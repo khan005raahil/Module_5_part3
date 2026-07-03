@@ -1,0 +1,3 @@
+**what is CI github action?**
+
+A CI GitHub Actions file is a workflow configuration that automates tasks whenever code is pushed to a GitHub repository or a pull request is created. It helps ensure the project works correctly by automatically checking out the code, installing dependencies, building the application, and running tests. This reduces manual work, helps detect errors early, and ensures that every change meets the project's quality requirements before it is merged. In this assignment, the GitHub Actions workflow automatically builds the Docker-based project and verifies that the application can be built successfully, providing a green check mark when all steps pass.
